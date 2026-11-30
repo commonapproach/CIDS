@@ -5,6 +5,11 @@ catalog*
 # Binary JAR files (can be downloaded as needed)
 *.jar
 
+# Files CIDS-validate.sh downloads and rebuilds itself
+validation/shacl-validation/cache/shacl/
+validation/shacl-validation/cache/codelists/
+validation/shacl-validation/cache/merged-codelists.ttl
+
 # Python bytecode
 __pycache__/
 *.pyc
