@@ -121,6 +121,10 @@ CIDS uses [semantic versioning](https://semver.org/), MAJOR.MINOR.PATCH:
 
 Each version has its own IRI, for example `https://ontology.commonapproach.org/cids/3.2.1`, and links to the version before it. Changes are recorded in [`CHANGELOG.md`](CHANGELOG.md), and earlier versions are kept in [`old-versions/`](old-versions/). Details are in [`POLICIES.md`](POLICIES.md).
 
+## Digital Public Goods Standard
+
+The project aims to meet the [Digital Public Goods Standard](https://www.digitalpublicgoods.net/standard): open license, clear ownership, platform independence, documentation, a privacy statement, and no collection of personal data.
+
 ## License and contact
 
 The Common Impact Data Standard is © 2025 Common Approach to Impact Measurement and is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
