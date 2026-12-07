@@ -94,10 +94,6 @@
       "@id": "sff:hasEDGProfile",
       "@type": "@id"
     },
-    "hasComment": {
-      "@id": "sff:hasComment",
-      "@type": "xsd:string"
-    },
     "forEDG": {
       "@id": "sff:forEDG",
       "@type": "@id"
