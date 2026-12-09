@@ -88,7 +88,7 @@ csh:UnexpectedImpactRisk_hasLikelihood_PropertyShape
         sh:path          cids:hasLikelihood;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "veryUnlikely" , "veryLikely" , "lowRisk" , "likely" , "highRisk" , "unlikely" , "mediumRisk";
+        csh:in           "highRisk" , "veryLikely" , "mediumRisk" , "likely" , "lowRisk" , "unlikely" , "veryUnlikely";
         csh:usedBy       cids:UnexpectedImpactRisk .
 
 csh:UnexpectedImpactRisk_hasIdentifier_PropertyShape
@@ -124,7 +124,7 @@ csh:UnexpectedImpactRisk_hasConsequence_PropertyShape
         sh:path          cids:hasConsequence;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "average" , "severe" , "minimal";
+        csh:in           "average" , "minimal" , "severe";
         csh:usedBy       cids:UnexpectedImpactRisk .
 
 csh:UnexpectedImpactRisk_forOutcome_PropertyShape
@@ -673,7 +673,7 @@ csh:Stakeholder_hasCatchmentArea_PropertyShape
         sh:path          cids:hasCatchmentArea;
         csh:activeTier   cids:EssentialTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "multinational" , "national" , "local" , "global" , "provincial";
+        csh:in           "national" , "global" , "local" , "provincial" , "multinational";
         csh:usedBy       cids:Stakeholder .
 
 csh:Stakeholder_forOrganization_PropertyShape
@@ -847,7 +847,7 @@ csh:StakeholderParticipationRisk_hasLikelihood_PropertyShape
         sh:path          cids:hasLikelihood;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "veryUnlikely" , "veryLikely" , "lowRisk" , "likely" , "highRisk" , "unlikely" , "mediumRisk";
+        csh:in           "highRisk" , "veryLikely" , "mediumRisk" , "likely" , "lowRisk" , "unlikely" , "veryUnlikely";
         csh:usedBy       cids:StakeholderParticipationRisk .
 
 csh:StakeholderParticipationRisk_hasIdentifier_PropertyShape
@@ -883,7 +883,7 @@ csh:StakeholderParticipationRisk_hasConsequence_PropertyShape
         sh:path          cids:hasConsequence;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "average" , "severe" , "minimal";
+        csh:in           "average" , "minimal" , "severe";
         csh:usedBy       cids:StakeholderParticipationRisk .
 
 csh:StakeholderParticipationRisk_forOutcome_PropertyShape
@@ -966,7 +966,7 @@ csh:StakeholderOutcome_intendedImpact_PropertyShape
         sh:path          cids:intendedImpact;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "neutral" , "positive" , "negative";
+        csh:in           "neutral" , "negative" , "positive";
         csh:usedBy       cids:StakeholderOutcome .
 
 csh:StakeholderOutcome_hasName_PropertyShape
@@ -1001,7 +1001,7 @@ csh:StakeholderOutcome_hasImportance_PropertyShape
         sh:path          cids:hasImportance;
         csh:activeTier   csh:CompleteTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "highImportance" , "unimportant" , "neutral" , "moderateImportance";
+        csh:in           "neutral" , "highImportance" , "unimportant" , "moderateImportance";
         csh:usedBy       cids:StakeholderOutcome .
 
 csh:StakeholderOutcome_hasImpactReport_PropertyShape
@@ -4157,7 +4157,7 @@ csh:ImpactRisk_hasLikelihood_PropertyShape
         sh:path          cids:hasLikelihood;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "veryUnlikely" , "veryLikely" , "lowRisk" , "likely" , "highRisk" , "unlikely" , "mediumRisk";
+        csh:in           "highRisk" , "veryLikely" , "mediumRisk" , "likely" , "lowRisk" , "unlikely" , "veryUnlikely";
         csh:usedBy       cids:ImpactRisk .
 
 csh:ImpactRisk_hasIdentifier_PropertyShape
@@ -4193,7 +4193,7 @@ csh:ImpactRisk_hasConsequence_PropertyShape
         sh:path          cids:hasConsequence;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "average" , "severe" , "minimal";
+        csh:in           "average" , "minimal" , "severe";
         csh:usedBy       cids:ImpactRisk .
 
 csh:ImpactRisk_forOutcome_PropertyShape
@@ -4275,7 +4275,7 @@ csh:ImpactReport_hasReportedImpact_PropertyShape
         sh:path          cids:hasReportedImpact;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "positive" , "negative" , "neutral";
+        csh:in           "positive" , "neutral" , "negative";
         csh:usedBy       cids:ImpactReport .
 
 csh:ImpactReport_hasName_PropertyShape
@@ -5457,7 +5457,7 @@ csh:ExternalRisk_hasLikelihood_PropertyShape
         sh:path          cids:hasLikelihood;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "veryUnlikely" , "veryLikely" , "lowRisk" , "likely" , "highRisk" , "unlikely" , "mediumRisk";
+        csh:in           "highRisk" , "veryLikely" , "mediumRisk" , "likely" , "lowRisk" , "unlikely" , "veryUnlikely";
         csh:usedBy       cids:ExternalRisk .
 
 csh:ExternalRisk_hasIdentifier_PropertyShape
@@ -5493,7 +5493,7 @@ csh:ExternalRisk_hasConsequence_PropertyShape
         sh:path          cids:hasConsequence;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "average" , "severe" , "minimal";
+        csh:in           "average" , "minimal" , "severe";
         csh:usedBy       cids:ExternalRisk .
 
 csh:ExternalRisk_forOutcome_PropertyShape
@@ -5574,7 +5574,7 @@ csh:ExecutionRisk_hasLikelihood_PropertyShape
         sh:path          cids:hasLikelihood;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "veryUnlikely" , "veryLikely" , "lowRisk" , "likely" , "highRisk" , "unlikely" , "mediumRisk";
+        csh:in           "highRisk" , "veryLikely" , "mediumRisk" , "likely" , "lowRisk" , "unlikely" , "veryUnlikely";
         csh:usedBy       cids:ExecutionRisk .
 
 csh:ExecutionRisk_hasIdentifier_PropertyShape
@@ -5610,7 +5610,7 @@ csh:ExecutionRisk_hasConsequence_PropertyShape
         sh:path          cids:hasConsequence;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "average" , "severe" , "minimal";
+        csh:in           "average" , "minimal" , "severe";
         csh:usedBy       cids:ExecutionRisk .
 
 csh:ExecutionRisk_forOutcome_PropertyShape
@@ -5691,7 +5691,7 @@ csh:EvidenceRisk_hasLikelihood_PropertyShape
         sh:path          cids:hasLikelihood;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "veryUnlikely" , "veryLikely" , "lowRisk" , "likely" , "highRisk" , "unlikely" , "mediumRisk";
+        csh:in           "highRisk" , "veryLikely" , "mediumRisk" , "likely" , "lowRisk" , "unlikely" , "veryUnlikely";
         csh:usedBy       cids:EvidenceRisk .
 
 csh:EvidenceRisk_hasIdentifier_PropertyShape
@@ -5727,7 +5727,7 @@ csh:EvidenceRisk_hasConsequence_PropertyShape
         sh:path          cids:hasConsequence;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "average" , "severe" , "minimal";
+        csh:in           "average" , "minimal" , "severe";
         csh:usedBy       cids:EvidenceRisk .
 
 csh:EvidenceRisk_forOutcome_PropertyShape
@@ -5926,7 +5926,7 @@ csh:EnduranceRisk_hasLikelihood_PropertyShape
         sh:path          cids:hasLikelihood;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "veryUnlikely" , "veryLikely" , "lowRisk" , "likely" , "highRisk" , "unlikely" , "mediumRisk";
+        csh:in           "highRisk" , "veryLikely" , "mediumRisk" , "likely" , "lowRisk" , "unlikely" , "veryUnlikely";
         csh:usedBy       cids:EnduranceRisk .
 
 csh:EnduranceRisk_hasIdentifier_PropertyShape
@@ -5962,7 +5962,7 @@ csh:EnduranceRisk_hasConsequence_PropertyShape
         sh:path          cids:hasConsequence;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "average" , "severe" , "minimal";
+        csh:in           "average" , "minimal" , "severe";
         csh:usedBy       cids:EnduranceRisk .
 
 csh:EnduranceRisk_forOutcome_PropertyShape
@@ -6043,7 +6043,7 @@ csh:EfficiencyRisk_hasLikelihood_PropertyShape
         sh:path          cids:hasLikelihood;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "veryUnlikely" , "veryLikely" , "lowRisk" , "likely" , "highRisk" , "unlikely" , "mediumRisk";
+        csh:in           "highRisk" , "veryLikely" , "mediumRisk" , "likely" , "lowRisk" , "unlikely" , "veryUnlikely";
         csh:usedBy       cids:EfficiencyRisk .
 
 csh:EfficiencyRisk_hasIdentifier_PropertyShape
@@ -6079,7 +6079,7 @@ csh:EfficiencyRisk_hasConsequence_PropertyShape
         sh:path          cids:hasConsequence;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "average" , "severe" , "minimal";
+        csh:in           "average" , "minimal" , "severe";
         csh:usedBy       cids:EfficiencyRisk .
 
 csh:EfficiencyRisk_forOutcome_PropertyShape
@@ -6160,7 +6160,7 @@ csh:DropOffRisk_hasLikelihood_PropertyShape
         sh:path          cids:hasLikelihood;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "veryUnlikely" , "veryLikely" , "lowRisk" , "likely" , "highRisk" , "unlikely" , "mediumRisk";
+        csh:in           "highRisk" , "veryLikely" , "mediumRisk" , "likely" , "lowRisk" , "unlikely" , "veryUnlikely";
         csh:usedBy       cids:DropOffRisk .
 
 csh:DropOffRisk_hasIdentifier_PropertyShape
@@ -6196,7 +6196,7 @@ csh:DropOffRisk_hasConsequence_PropertyShape
         sh:path          cids:hasConsequence;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "average" , "severe" , "minimal";
+        csh:in           "average" , "minimal" , "severe";
         csh:usedBy       cids:DropOffRisk .
 
 csh:DropOffRisk_forOutcome_PropertyShape
@@ -6421,7 +6421,7 @@ csh:ContributingStakeholder_hasCatchmentArea_PropertyShape
         sh:path          cids:hasCatchmentArea;
         csh:activeTier   cids:EssentialTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "multinational" , "national" , "local" , "global" , "provincial";
+        csh:in           "national" , "global" , "local" , "provincial" , "multinational";
         csh:usedBy       cids:ContributingStakeholder .
 
 csh:ContributingStakeholder_forOrganization_PropertyShape
@@ -6864,7 +6864,7 @@ csh:BeneficialStakeholder_hasCatchmentArea_PropertyShape
         sh:path          cids:hasCatchmentArea;
         csh:activeTier   cids:EssentialTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "multinational" , "national" , "local" , "global" , "provincial";
+        csh:in           "national" , "global" , "local" , "provincial" , "multinational";
         csh:usedBy       cids:BeneficialStakeholder .
 
 csh:BeneficialStakeholder_forOrganization_PropertyShape
@@ -6947,7 +6947,7 @@ csh:AlignmentRisk_hasLikelihood_PropertyShape
         sh:path          cids:hasLikelihood;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "veryUnlikely" , "veryLikely" , "lowRisk" , "likely" , "highRisk" , "unlikely" , "mediumRisk";
+        csh:in           "highRisk" , "veryLikely" , "mediumRisk" , "likely" , "lowRisk" , "unlikely" , "veryUnlikely";
         csh:usedBy       cids:AlignmentRisk .
 
 csh:AlignmentRisk_hasIdentifier_PropertyShape
@@ -6983,7 +6983,7 @@ csh:AlignmentRisk_hasConsequence_PropertyShape
         sh:path          cids:hasConsequence;
         csh:activeTier   cids:FullTier;
         csh:cardinality  csh:ExactlyOne;
-        csh:in           "average" , "severe" , "minimal";
+        csh:in           "average" , "minimal" , "severe";
         csh:usedBy       cids:AlignmentRisk .
 
 csh:AlignmentRisk_forOutcome_PropertyShape
@@ -7343,6 +7343,10 @@ cids:esdc  rdf:type   cids:Organization , owl:NamedIndividual;
         csh:memberOf  cids:Organization .
 
 cids:better  rdf:type  owl:NamedIndividual .
+
+cids:bdc  rdf:type    cids:Organization , owl:NamedIndividual;
+        rdfs:label    "Business Development Bank of Canada"@en;
+        csh:memberOf  cids:Organization .
 
 cids:average  rdf:type  owl:NamedIndividual .
 
