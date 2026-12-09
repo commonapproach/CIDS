@@ -13,10 +13,10 @@ CIDS is published by [Common Approach to Impact Measurement](https://www.commona
 
 ## Current version
 
-The current version is **CIDS 3.2.1**.
+The current version is **CIDS 3.2.2**.
 
 - Published ontology and documentation: https://ontology.commonapproach.org/cids
-- This version: https://ontology.commonapproach.org/cids/3.2.1
+- This version: https://ontology.commonapproach.org/cids/3.2.2
 - JSON-LD context: https://ontology.commonapproach.org/contexts/cidsContext.jsonld
 - SHACL shapes, for example the Basic tier: https://ontology.commonapproach.org/validation/shacl/cids.basictier.shacl.ttl
 - Code lists: https://codelist.commonapproach.org
